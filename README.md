@@ -2,7 +2,7 @@
 
 对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。
 
-[打开工具](https://modb-api.github.io/openai-compatible-examples/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=openai-compatible-examples&utm_content=readme)
+[打开工具](https://kit.modbapi.com/openai-compatible-examples/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=openai-compatible-examples&utm_content=readme)
 
 ## 示例
 
@@ -16,4 +16,4 @@
 
 ## 配套资源
 
-[模型指南](https://modb-api.github.io/ai-model-guide/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html) · [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html) · [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html) · [SSE 流式响应解析器 · LLM Stream Viewer](https://modb-api.github.io/llm-sse-viewer/) · [API 请求组装台](https://modb-api.github.io/ai-api-playground/)
+[模型指南](https://guide.modbapi.com/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
