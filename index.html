@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OpenAI 兼容接口示例 · OpenAI-compatible examples | ModbAPI</title>
+    <meta
+      name="description"
+      content="对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。"
+    />
+    <link
+      rel="canonical"
+      href="https://modb-api.github.io/openai-compatible-examples/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="OpenAI 兼容接口示例" />
+    <meta
+      property="og:description"
+      content="对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。"
+    />
+    <meta
+      property="og:url"
+      content="https://modb-api.github.io/openai-compatible-examples/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="OpenAI-compatible examples" />
+    <meta
+      name="twitter:description"
+      content="对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "OpenAI 兼容接口示例",
+        "alternateName": "OpenAI-compatible examples",
+        "description": "对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。",
+        "url": "https://modb-api.github.io/openai-compatible-examples/",
+        "inLanguage": "zh-CN",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"
+          ><b>M</b> ModbAPI　/　工具 15</a
+        ><a href="https://github.com/Modb-API/openai-compatible-examples"
+          >GitHub ↗</a
+        >
+      </nav>
+      <header>
+        <small>OPENAI-COMPATIBLE EXAMPLES</small>
+        <h1>OpenAI 兼容接口示例</h1>
+        <p>
+          对照 cURL、Python、Node.js
+          的请求与响应，识别普通文本、流式片段和结束事件。
+        </p>
+      </header>
+      <section>
+        <form>
+          <label
+            >示例语言<select>
+              <option>cURL</option>
+              <option>Python</option>
+              <option>Node.js</option>
+            </select></label
+          ><label
+            >读取方式<select>
+              <option>普通响应</option>
+              <option>SSE 流式</option>
+            </select></label
+          ><label
+            >模型 ID<textarea rows="2" maxlength="20000" required>
+gpt-6.3-astra</textarea></label
+          ><label
+            >用户问题<textarea rows="2" maxlength="20000" required>
+用一句话解释什么是缓存。</textarea>
+          </label>
+          <div class="actions"><button type="reset">恢复示例</button></div>
+        </form>
+        <aside>
+          <div class="actions">
+            <small>结果预览</small><button id="copy">复制结果</button>
+          </div>
+          <h2 id="headline" aria-live="polite"></h2>
+          <pre id="output"></pre>
+          <p id="tip"></p>
+          <span id="status" role="status"></span>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <h2>用示例核对结果</h2>
+          <p>
+            选择 SSE 后，请求的 stream 为 true。样本事件中的 delta.content
+            分别是「缓」和「存」，合并为「缓存」；[DONE] 是结束标记。
+          </p>
+        </div>
+        <div>
+          <h2>使用要点</h2>
+          <p>
+            普通响应读取
+            choices[0].message.content。流式响应按事件拆分，不能直接对整段调用
+            JSON.parse。网络块边界不一定是事件边界。
+          </p>
+        </div>
+      </article>
+      <h2>配套工具与教程</h2>
+      <div class="links">
+        <a href="https://modb-api.github.io/ai-model-guide/">模型指南 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html"
+          >GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？ ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html"
+          >gpt-6.2-sol ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html"
+          >gpt-6.3-astra ↗</a
+        ><a href="https://modb-api.github.io/llm-sse-viewer/"
+          >SSE 流式响应解析器 · LLM Stream Viewer ↗</a
+        ><a href="https://modb-api.github.io/ai-api-playground/"
+          >API 请求组装台 ↗</a
+        >
+      </div>
+      <footer>
+        <span>仅生成示例，外部执行 API 请求可能计费。</span
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=openai-compatible-examples&amp;utm_content=tool"
+          >在 ModbAPI 核对模型和定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
